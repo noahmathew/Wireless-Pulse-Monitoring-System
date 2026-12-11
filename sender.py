@@ -6,7 +6,7 @@ and sends it to a receiver Pi via Bluetooth.
 Using RFCOMM protocol.
 
 
-Author: Noah Mathew
+Author: Liam Goodemote, Noah Mathew
 """
 
 
